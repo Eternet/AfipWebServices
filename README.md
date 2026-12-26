@@ -1,6 +1,6 @@
 # Clientes de servicios de ARCA
 
-`AfipWebServicesClient` contiene autenticación WSAA y clientes SOAP. Requiere .NET 9.
+`AfipWebServicesClient` contiene autenticación WSAA y clientes SOAP. La biblioteca y el ejemplo de consola `ConsoleAppTest` tienen como destino .NET 11 (`net11.0`).
 
 ## Constancia de inscripción
 
